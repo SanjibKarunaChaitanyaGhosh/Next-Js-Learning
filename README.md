@@ -60,7 +60,7 @@ My goal is to understand the concepts deeply, implement them in code, and build 
 
 ## 📊 Learning Progress
 
-- ✅ Complete the entire tutorial roadmap.
+- [ ] Complete the entire tutorial roadmap.
 - [ ] Practice every topic with code examples.
 - [ ] Build a full-stack Next.js application.
 - [ ] Deploy a project and document the experience.
@@ -73,9 +73,9 @@ My goal is to understand the concepts deeply, implement them in code, and build 
 
 ### 🟢 Phase 1: Getting Started with Next.js
 
-- [ ] Install Next.js and create your first application
-- [ ] Understand the App Folder Structure and `layout.js`
-- [ ] Learn the Next.js App Router
+- ✅ Install Next.js and create your first application
+- ✅ Understand the App Folder Structure and `layout.js`
+- ✅ Learn the Next.js App Router
 - [ ] Build a Navbar using the Next.js `Link` component
 - [ ] Understand Route Groups and Multiple Layouts
 - [ ] Hide the Navbar on Specific Pages using Conditional Layouts
