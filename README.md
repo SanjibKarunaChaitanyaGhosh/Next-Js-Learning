@@ -25,7 +25,7 @@ markdown
 **Completed:**
 
 ```markdown
-- [x] Learn Dynamic Routing in Next.js
+- [✅] Learn Dynamic Routing in Next.js
 ```
 
 Whenever I finish a tutorial, I will:
@@ -41,7 +41,7 @@ Whenever I finish a tutorial, I will:
 ## 📁 Repository Structure
 
 ```text
-nextjs-learning-roadmap/
+Next-Js-Learning/
 ├── README.mds/
 ├── animations/
 └── projects/
@@ -60,7 +60,7 @@ My goal is to understand the concepts deeply, implement them in code, and build 
 
 ## 📊 Learning Progress
 
-- [ ] Complete the entire tutorial roadmap.
+- [✅] Complete the entire tutorial roadmap.
 - [ ] Practice every topic with code examples.
 - [ ] Build a full-stack Next.js application.
 - [ ] Deploy a project and document the experience.
