@@ -84,7 +84,7 @@ My goal is to understand the concepts deeply, implement them in code, and build 
 
 - ✅ Install Tailwind CSS in Next.js
 - ✅ Understand Global CSS vs CSS Modules
-- [ ] Learn the Next.js Image Component
+- ✅ Learn the Next.js Image Component
 - [ ] Use the Next.js Font Component
 - [ ] Add Multiple Fonts and Configure Typography
 - [ ] Implement Metadata, SEO, Favicons, and Social Media Cards
