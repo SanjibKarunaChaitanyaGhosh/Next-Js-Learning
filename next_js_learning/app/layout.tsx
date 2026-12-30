@@ -1,13 +1,19 @@
-import Navigation from "../components/Navigation";
+import type { Metadata } from "next";
+// import "./globals.css";
 
-export default function RootLayout({children}: {children: React.ReactNode;}) {
+export const metadata: Metadata = {
+  title: "My Website",
+  description: "Learning Next.js",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
-    <html>
-      <body>
-        <p>This is Navigation Bar</p>
-        {<Navigation />}
-        {children}
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
   );
 }
