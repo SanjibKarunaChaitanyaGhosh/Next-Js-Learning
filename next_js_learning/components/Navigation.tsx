@@ -3,8 +3,10 @@ import Link from "next/link";
 export default function Navigation() {
     return (
       <>
-        <header className="grid grid-col-2">
-          <div className="">Sanjib Logo</div>
+        <header className="grid grid-cols-2 items-center px-8 py-4">
+          <div className="text-xl font-bold">
+            Sanjib Logo
+          </div>
           <nav>
             <ul>
               <li>
