@@ -77,7 +77,7 @@ My goal is to understand the concepts deeply, implement them in code, and build 
 - ✅ Understand the App Folder Structure and `layout.js`
 - ✅ Learn the Next.js App Router
 - ✅ Build a Navbar using the Next.js `Link` component
-- [ ] Understand Route Groups and Multiple Layouts
+- ✅ Understand Route Groups and Multiple Layouts
 - [ ] Hide the Navbar on Specific Pages using Conditional Layouts
 
 ### 🎨 Phase 2: Styling and UI Components
