@@ -1,6 +1,21 @@
 import Image from "next/image";
 import style from "./about.module.css"
 import sanjib from "../../../public/Sanjib.jpeg"
+import type { Metadata } from "next";
+
+
+export const metadata: Metadata = {
+  title: "About Page",
+  description: "Learning Meta Data",
+  authors: [
+    { name: "Sanjib" },
+    {
+      name: "SG",
+      url:"goole.com"
+    }],
+  keywords:['nextjs','reactjs','fullstack']
+};
+
 
 const About = async () => {
     return (

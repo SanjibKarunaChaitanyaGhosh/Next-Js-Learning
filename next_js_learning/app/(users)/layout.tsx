@@ -6,7 +6,7 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
     return (
         <>
-        <Navigation />
+        {/* <Navigation /> */}
         {children}
       </>
 
