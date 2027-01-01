@@ -20,7 +20,7 @@ const About = async () => {
             quality={75}
             loading="eager"
             placeholder="blur"
-            // blurDataURL=""
+            blurDataURL=""
           />
         </div>
       </>
